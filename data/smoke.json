@@ -1,13 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T02:20:49Z",
+  "generated_at": "2026-12-06T11:53:24Z",
   "timezone": "America/Los_Angeles",
   "weekend": {
     "days": [
-      "2026-12-05",
       "2026-12-06"
     ],
-    "label": "Sat and Sun"
+    "label": "Sun"
   },
   "credits": [
     "Open-Meteo",
@@ -19,28 +18,28 @@
       "id": "aq",
       "name": "Open-Meteo air quality",
       "ok": true,
-      "fetched_at": "2026-12-06T02:20:50Z",
+      "fetched_at": "2026-12-06T11:53:25Z",
       "error": null
     },
     {
       "id": "wind",
       "name": "Open-Meteo forecast",
       "ok": true,
-      "fetched_at": "2026-12-06T02:20:50Z",
+      "fetched_at": "2026-12-06T11:53:25Z",
       "error": null
     },
     {
       "id": "nws",
       "name": "National Weather Service alerts",
       "ok": true,
-      "fetched_at": "2026-12-06T02:20:52Z",
+      "fetched_at": "2026-12-06T11:53:28Z",
       "error": null
     },
     {
       "id": "fires",
       "name": "NIFC current wildland fire incidents",
       "ok": true,
-      "fetched_at": "2026-12-06T02:20:50Z",
+      "fetched_at": "2026-12-06T11:53:25Z",
       "error": null
     }
   ],
@@ -50,14 +49,14 @@
       "zip": "94515",
       "lat": 38.579,
       "lon": -122.58,
-      "aqi": 45,
-      "band": "good",
+      "aqi": 51,
+      "band": "moderate",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 45",
-      "weekend": "Some haze likely Sat and Sun",
-      "why": "Wind from the N at 5 mph; no active fires within 50 miles.",
+      "now": "A little haze. AQI 51",
+      "weekend": "Some haze likely Sun",
+      "why": "Wind from the E at 1 mph; no active fires within 50 miles.",
       "sources_failed": []
     },
     {
@@ -65,14 +64,14 @@
       "zip": "94574",
       "lat": 38.505,
       "lon": -122.47,
-      "aqi": 45,
-      "band": "good",
+      "aqi": 51,
+      "band": "moderate",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 45",
-      "weekend": "Some haze likely Sat and Sun",
-      "why": "Wind from the E at 4 mph; no active fires within 50 miles.",
+      "now": "A little haze. AQI 51",
+      "weekend": "Some haze likely Sun",
+      "why": "Calm wind; no active fires within 50 miles.",
       "sources_failed": []
     },
     {
@@ -80,14 +79,14 @@
       "zip": "94599",
       "lat": 38.401,
       "lon": -122.361,
-      "aqi": 45,
-      "band": "good",
+      "aqi": 51,
+      "band": "moderate",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 45",
-      "weekend": "Some haze likely Sat and Sun",
-      "why": "Wind from the SE at 6 mph; no active fires within 50 miles.",
+      "now": "A little haze. AQI 51",
+      "weekend": "Some haze likely Sun",
+      "why": "Wind from the SE at 2 mph; no active fires within 50 miles.",
       "sources_failed": []
     },
     {
@@ -95,14 +94,14 @@
       "zip": "94558",
       "lat": 38.297,
       "lon": -122.287,
-      "aqi": 45,
-      "band": "good",
+      "aqi": 51,
+      "band": "moderate",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 45",
-      "weekend": "Some haze likely Sat and Sun",
-      "why": "Wind from the SE at 3 mph; no active fires within 50 miles.",
+      "now": "A little haze. AQI 51",
+      "weekend": "Some haze likely Sun",
+      "why": "Calm wind; no active fires within 50 miles.",
       "sources_failed": []
     },
     {
@@ -110,14 +109,14 @@
       "zip": "95476",
       "lat": 38.292,
       "lon": -122.458,
-      "aqi": 45,
-      "band": "good",
+      "aqi": 51,
+      "band": "moderate",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 45",
-      "weekend": "Some haze likely Sat and Sun",
-      "why": "Wind from the NE at 4 mph; no active fires within 50 miles.",
+      "now": "A little haze. AQI 51",
+      "weekend": "Some haze likely Sun",
+      "why": "Wind from the NE at 3 mph; no active fires within 50 miles.",
       "sources_failed": []
     },
     {
@@ -125,14 +124,14 @@
       "zip": "95448",
       "lat": 38.611,
       "lon": -122.869,
-      "aqi": 31,
+      "aqi": 30,
       "band": "good",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 31",
+      "now": "Clear. AQI 30",
       "weekend": "Some haze likely Sun",
-      "why": "Wind from the E at 3 mph; no active fires within 50 miles.",
+      "why": "Wind from the NE at 1 mph; no active fires within 50 miles.",
       "sources_failed": []
     },
     {
@@ -140,14 +139,14 @@
       "zip": "95404",
       "lat": 38.44,
       "lon": -122.714,
-      "aqi": 49,
-      "band": "good",
+      "aqi": 51,
+      "band": "moderate",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 49",
-      "weekend": "Some haze likely Sat and Sun",
-      "why": "Wind from the E at 6 mph; no active fires within 50 miles.",
+      "now": "A little haze. AQI 51",
+      "weekend": "Some haze likely Sun",
+      "why": "Wind from the NE at 2 mph; no active fires within 50 miles.",
       "sources_failed": []
     },
     {
@@ -155,14 +154,14 @@
       "zip": "95441",
       "lat": 38.705,
       "lon": -122.902,
-      "aqi": 31,
+      "aqi": 30,
       "band": "good",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 31",
+      "now": "Clear. AQI 30",
       "weekend": "Some haze likely Sun",
-      "why": "Wind from the NE at 2 mph; no active fires within 50 miles.",
+      "why": "Wind from the SW at 2 mph; no active fires within 50 miles.",
       "sources_failed": []
     },
     {
@@ -170,14 +169,14 @@
       "zip": "95425",
       "lat": 38.805,
       "lon": -123.017,
-      "aqi": 31,
+      "aqi": 32,
       "band": "good",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 31",
+      "now": "Clear. AQI 32",
       "weekend": "Some haze likely Sun",
-      "why": "Wind from the W at 2 mph; no active fires within 50 miles.",
+      "why": "Wind from the W at 1 mph; no active fires within 50 miles.",
       "sources_failed": []
     },
     {
@@ -185,14 +184,14 @@
       "zip": "95461",
       "lat": 38.752,
       "lon": -122.615,
-      "aqi": 31,
+      "aqi": 30,
       "band": "good",
       "weekend_band": "moderate",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 31",
+      "now": "Clear. AQI 30",
       "weekend": "Some haze likely Sun",
-      "why": "Wind from the W at 6 mph; no active fires within 50 miles.",
+      "why": "Calm wind; no active fires within 50 miles.",
       "sources_failed": []
     }
   ]
