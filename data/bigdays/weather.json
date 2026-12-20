@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T17:41:46Z",
+  "generated_at": "2026-12-20T17:50:03Z",
   "source": "National Weather Service, api.weather.gov",
   "heat_threshold_f": 95,
   "points": {
@@ -10,31 +10,15 @@
       "lon": -122.2869,
       "ok": true,
       "forecast_url": "https://api.weather.gov/gridpoints/MTR/94,127/forecast",
-      "updated": "2026-12-19T16:42:17+00:00",
+      "updated": "2026-12-20T16:46:58+00:00",
       "periods": [
         {
-          "startTime": "2026-12-19T09:00:00-08:00",
-          "endTime": "2026-12-19T18:00:00-08:00",
-          "isDaytime": true,
-          "temperature": 61,
-          "temperatureUnit": "F",
-          "shortForecast": "Areas Of Fog then Partly Sunny"
-        },
-        {
-          "startTime": "2026-12-19T18:00:00-08:00",
-          "endTime": "2026-12-20T06:00:00-08:00",
-          "isDaytime": false,
-          "temperature": 38,
-          "temperatureUnit": "F",
-          "shortForecast": "Areas Of Fog"
-        },
-        {
-          "startTime": "2026-12-20T06:00:00-08:00",
+          "startTime": "2026-12-20T09:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "isDaytime": true,
-          "temperature": 58,
+          "temperature": 57,
           "temperatureUnit": "F",
-          "shortForecast": "Areas Of Fog then Light Rain"
+          "shortForecast": "Light Rain"
         },
         {
           "startTime": "2026-12-20T18:00:00-08:00",
@@ -42,7 +26,7 @@
           "isDaytime": false,
           "temperature": 35,
           "temperatureUnit": "F",
-          "shortForecast": "Light Rain then Mostly Cloudy"
+          "shortForecast": "Light Rain Likely"
         },
         {
           "startTime": "2026-12-21T06:00:00-08:00",
@@ -50,21 +34,21 @@
           "isDaytime": true,
           "temperature": 52,
           "temperatureUnit": "F",
-          "shortForecast": "Sunny"
+          "shortForecast": "Slight Chance Light Rain then Mostly Sunny"
         },
         {
           "startTime": "2026-12-21T18:00:00-08:00",
           "endTime": "2026-12-22T06:00:00-08:00",
           "isDaytime": false,
-          "temperature": 29,
+          "temperature": 30,
           "temperatureUnit": "F",
-          "shortForecast": "Clear then Patchy Fog"
+          "shortForecast": "Mostly Clear"
         },
         {
           "startTime": "2026-12-22T06:00:00-08:00",
           "endTime": "2026-12-22T18:00:00-08:00",
           "isDaytime": true,
-          "temperature": 52,
+          "temperature": 53,
           "temperatureUnit": "F",
           "shortForecast": "Patchy Fog then Sunny"
         },
@@ -80,49 +64,65 @@
           "startTime": "2026-12-23T06:00:00-08:00",
           "endTime": "2026-12-23T18:00:00-08:00",
           "isDaytime": true,
-          "temperature": 52,
+          "temperature": 51,
           "temperatureUnit": "F",
-          "shortForecast": "Areas Of Fog then Sunny"
+          "shortForecast": "Areas Of Fog then Mostly Sunny"
         },
         {
           "startTime": "2026-12-23T18:00:00-08:00",
           "endTime": "2026-12-24T06:00:00-08:00",
           "isDaytime": false,
-          "temperature": 28,
+          "temperature": 31,
           "temperatureUnit": "F",
-          "shortForecast": "Areas Of Fog"
+          "shortForecast": "Mostly Cloudy then Slight Chance Light Rain"
         },
         {
           "startTime": "2026-12-24T06:00:00-08:00",
           "endTime": "2026-12-24T18:00:00-08:00",
           "isDaytime": true,
-          "temperature": 49,
+          "temperature": 51,
           "temperatureUnit": "F",
-          "shortForecast": "Chance Light Rain"
+          "shortForecast": "Rain"
         },
         {
           "startTime": "2026-12-24T18:00:00-08:00",
           "endTime": "2026-12-25T06:00:00-08:00",
           "isDaytime": false,
-          "temperature": 33,
+          "temperature": 38,
           "temperatureUnit": "F",
-          "shortForecast": "Chance Light Rain"
+          "shortForecast": "Rain"
         },
         {
           "startTime": "2026-12-25T06:00:00-08:00",
           "endTime": "2026-12-25T18:00:00-08:00",
           "isDaytime": true,
-          "temperature": 52,
+          "temperature": 55,
           "temperatureUnit": "F",
-          "shortForecast": "Light Rain Likely"
+          "shortForecast": "Chance Light Rain"
         },
         {
           "startTime": "2026-12-25T18:00:00-08:00",
           "endTime": "2026-12-26T06:00:00-08:00",
           "isDaytime": false,
-          "temperature": 35,
+          "temperature": 37,
           "temperatureUnit": "F",
           "shortForecast": "Chance Light Rain"
+        },
+        {
+          "startTime": "2026-12-26T06:00:00-08:00",
+          "endTime": "2026-12-26T18:00:00-08:00",
+          "isDaytime": true,
+          "temperature": 57,
+          "temperatureUnit": "F",
+          "shortForecast": "Rain Likely"
+        },
+        {
+          "startTime": "2026-12-26T18:00:00-08:00",
+          "endTime": "2026-12-27T06:00:00-08:00",
+          "isDaytime": false,
+          "temperature": 39,
+          "temperatureUnit": "F",
+          "shortForecast": "Light Rain Likely"
         }
       ]
     },
@@ -132,31 +132,15 @@
       "lon": -122.7141,
       "ok": true,
       "forecast_url": "https://api.weather.gov/gridpoints/MTR/81,137/forecast",
-      "updated": "2026-12-19T16:42:17+00:00",
+      "updated": "2026-12-20T17:41:50+00:00",
       "periods": [
         {
-          "startTime": "2026-12-19T09:00:00-08:00",
-          "endTime": "2026-12-19T18:00:00-08:00",
-          "isDaytime": true,
-          "temperature": 64,
-          "temperatureUnit": "F",
-          "shortForecast": "Partly Sunny"
-        },
-        {
-          "startTime": "2026-12-19T18:00:00-08:00",
-          "endTime": "2026-12-20T06:00:00-08:00",
-          "isDaytime": false,
-          "temperature": 42,
-          "temperatureUnit": "F",
-          "shortForecast": "Areas Of Fog"
-        },
-        {
-          "startTime": "2026-12-20T06:00:00-08:00",
+          "startTime": "2026-12-20T09:00:00-08:00",
           "endTime": "2026-12-20T18:00:00-08:00",
           "isDaytime": true,
           "temperature": 57,
           "temperatureUnit": "F",
-          "shortForecast": "Rain"
+          "shortForecast": "Light Rain"
         },
         {
           "startTime": "2026-12-20T18:00:00-08:00",
@@ -164,7 +148,7 @@
           "isDaytime": false,
           "temperature": 35,
           "temperatureUnit": "F",
-          "shortForecast": "Light Rain"
+          "shortForecast": "Light Rain Likely"
         },
         {
           "startTime": "2026-12-21T06:00:00-08:00",
@@ -194,7 +178,7 @@
           "startTime": "2026-12-22T18:00:00-08:00",
           "endTime": "2026-12-23T06:00:00-08:00",
           "isDaytime": false,
-          "temperature": 28,
+          "temperature": 29,
           "temperatureUnit": "F",
           "shortForecast": "Areas Of Fog"
         },
@@ -202,7 +186,7 @@
           "startTime": "2026-12-23T06:00:00-08:00",
           "endTime": "2026-12-23T18:00:00-08:00",
           "isDaytime": true,
-          "temperature": 54,
+          "temperature": 53,
           "temperatureUnit": "F",
           "shortForecast": "Areas Of Fog then Mostly Sunny"
         },
@@ -210,41 +194,57 @@
           "startTime": "2026-12-23T18:00:00-08:00",
           "endTime": "2026-12-24T06:00:00-08:00",
           "isDaytime": false,
-          "temperature": 30,
+          "temperature": 33,
           "temperatureUnit": "F",
-          "shortForecast": "Mostly Cloudy then Areas Of Fog"
+          "shortForecast": "Mostly Cloudy then Chance Light Rain"
         },
         {
           "startTime": "2026-12-24T06:00:00-08:00",
           "endTime": "2026-12-24T18:00:00-08:00",
           "isDaytime": true,
-          "temperature": 52,
+          "temperature": 53,
           "temperatureUnit": "F",
-          "shortForecast": "Chance Rain"
+          "shortForecast": "Rain"
         },
         {
           "startTime": "2026-12-24T18:00:00-08:00",
           "endTime": "2026-12-25T06:00:00-08:00",
           "isDaytime": false,
-          "temperature": 35,
+          "temperature": 39,
           "temperatureUnit": "F",
-          "shortForecast": "Rain Likely"
+          "shortForecast": "Rain"
         },
         {
           "startTime": "2026-12-25T06:00:00-08:00",
           "endTime": "2026-12-25T18:00:00-08:00",
           "isDaytime": true,
-          "temperature": 54,
+          "temperature": 57,
           "temperatureUnit": "F",
-          "shortForecast": "Light Rain Likely"
+          "shortForecast": "Chance Light Rain"
         },
         {
           "startTime": "2026-12-25T18:00:00-08:00",
           "endTime": "2026-12-26T06:00:00-08:00",
           "isDaytime": false,
-          "temperature": 37,
+          "temperature": 39,
           "temperatureUnit": "F",
-          "shortForecast": "Chance Light Rain"
+          "shortForecast": "Light Rain Likely"
+        },
+        {
+          "startTime": "2026-12-26T06:00:00-08:00",
+          "endTime": "2026-12-26T18:00:00-08:00",
+          "isDaytime": true,
+          "temperature": 58,
+          "temperatureUnit": "F",
+          "shortForecast": "Rain"
+        },
+        {
+          "startTime": "2026-12-26T18:00:00-08:00",
+          "endTime": "2026-12-27T06:00:00-08:00",
+          "isDaytime": false,
+          "temperature": 40,
+          "temperatureUnit": "F",
+          "shortForecast": "Light Rain Likely"
         }
       ]
     }
