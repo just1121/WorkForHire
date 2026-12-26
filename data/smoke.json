@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T17:40:16Z",
+  "generated_at": "2026-12-26T21:49:15Z",
   "timezone": "America/Los_Angeles",
   "weekend": {
     "days": [
@@ -19,28 +19,28 @@
       "id": "aq",
       "name": "Open-Meteo air quality",
       "ok": true,
-      "fetched_at": "2026-12-26T17:40:17Z",
+      "fetched_at": "2026-12-26T21:49:15Z",
       "error": null
     },
     {
       "id": "wind",
       "name": "Open-Meteo forecast",
-      "ok": false,
-      "fetched_at": null,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=38.579%2C38.505%2C38.401%2C38.297%2C38.292%2C38.611%2C38.440%2C38.705%2C38.805%2C38.752&longitude=-122.580%"
+      "ok": true,
+      "fetched_at": "2026-12-26T21:49:15Z",
+      "error": null
     },
     {
       "id": "nws",
       "name": "National Weather Service alerts",
       "ok": true,
-      "fetched_at": "2026-12-26T17:40:19Z",
+      "fetched_at": "2026-12-26T21:49:18Z",
       "error": null
     },
     {
       "id": "fires",
       "name": "NIFC current wildland fire incidents",
       "ok": true,
-      "fetched_at": "2026-12-26T17:40:17Z",
+      "fetched_at": "2026-12-26T21:49:15Z",
       "error": null
     }
   ],
@@ -50,226 +50,150 @@
       "zip": "94515",
       "lat": 38.579,
       "lon": -122.58,
-      "aqi": 46,
+      "aqi": 44,
       "band": "good",
       "weekend_band": "moderate",
-      "fire": {
-        "name": "North",
-        "miles": 41,
-        "bearing": "SW",
-        "upwind": null,
-        "acres": null,
-        "contained": null
-      },
+      "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 46",
+      "now": "Clear. AQI 44",
       "weekend": "Some haze likely Sat and Sun",
-      "why": "No data from Open-Meteo right now; the North Fire, 41 miles SW, weekend wind not known yet.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the W at 5 mph; no active fires within 50 miles.",
+      "sources_failed": []
     },
     {
       "name": "St. Helena",
       "zip": "94574",
       "lat": 38.505,
       "lon": -122.47,
-      "aqi": 46,
+      "aqi": 44,
       "band": "good",
       "weekend_band": "moderate",
-      "fire": {
-        "name": "North",
-        "miles": 40,
-        "bearing": "SW",
-        "upwind": null,
-        "acres": null,
-        "contained": null
-      },
+      "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 46",
+      "now": "Clear. AQI 44",
       "weekend": "Some haze likely Sat and Sun",
-      "why": "No data from Open-Meteo right now; the North Fire, 40 miles SW, weekend wind not known yet.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the S at 4 mph; no active fires within 50 miles.",
+      "sources_failed": []
     },
     {
       "name": "Yountville",
       "zip": "94599",
       "lat": 38.401,
       "lon": -122.361,
-      "aqi": 46,
+      "aqi": 44,
       "band": "good",
       "weekend_band": "moderate",
-      "fire": {
-        "name": "CA GNP 12008 TENNESSEE",
-        "miles": 39,
-        "bearing": "S",
-        "upwind": null,
-        "acres": null,
-        "contained": null
-      },
+      "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 46",
+      "now": "Clear. AQI 44",
       "weekend": "Some haze likely Sat and Sun",
-      "why": "No data from Open-Meteo right now; the Ca Gnp 12008 Tennessee Fire, 39 miles S, weekend wind not known yet.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the S at 8 mph; no active fires within 50 miles.",
+      "sources_failed": []
     },
     {
       "name": "Napa",
       "zip": "94558",
       "lat": 38.297,
       "lon": -122.287,
-      "aqi": 46,
+      "aqi": 44,
       "band": "good",
       "weekend_band": "moderate",
-      "fire": {
-        "name": "CA GNP 12008 TENNESSEE",
-        "miles": 33,
-        "bearing": "SW",
-        "upwind": null,
-        "acres": null,
-        "contained": null
-      },
+      "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 46",
+      "now": "Clear. AQI 44",
       "weekend": "Some haze likely Sat and Sun",
-      "why": "No data from Open-Meteo right now; the Ca Gnp 12008 Tennessee Fire, 33 miles SW, weekend wind not known yet.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the SW at 8 mph; no active fires within 50 miles.",
+      "sources_failed": []
     },
     {
       "name": "Sonoma",
       "zip": "95476",
       "lat": 38.292,
       "lon": -122.458,
-      "aqi": 46,
+      "aqi": 44,
       "band": "good",
       "weekend_band": "moderate",
-      "fire": {
-        "name": "CA GNP 12008 TENNESSEE",
-        "miles": 30,
-        "bearing": "S",
-        "upwind": null,
-        "acres": null,
-        "contained": null
-      },
+      "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 46",
+      "now": "Clear. AQI 44",
       "weekend": "Some haze likely Sat and Sun",
-      "why": "No data from Open-Meteo right now; the Ca Gnp 12008 Tennessee Fire, 30 miles S, weekend wind not known yet.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the SW at 6 mph; no active fires within 50 miles.",
+      "sources_failed": []
     },
     {
       "name": "Healdsburg",
       "zip": "95448",
       "lat": 38.611,
       "lon": -122.869,
-      "aqi": 27,
+      "aqi": 35,
       "band": "good",
       "weekend_band": "good",
-      "fire": {
-        "name": "North",
-        "miles": 37,
-        "bearing": "S",
-        "upwind": null,
-        "acres": null,
-        "contained": null
-      },
+      "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 27",
+      "now": "Clear. AQI 35",
       "weekend": "Clear",
-      "why": "No data from Open-Meteo right now; the North Fire, 37 miles S, weekend wind not known yet.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the SW at 9 mph; no active fires within 50 miles.",
+      "sources_failed": []
     },
     {
       "name": "Santa Rosa",
       "zip": "95404",
       "lat": 38.44,
       "lon": -122.714,
-      "aqi": 37,
+      "aqi": 36,
       "band": "good",
       "weekend_band": "moderate",
-      "fire": {
-        "name": "North",
-        "miles": 29,
-        "bearing": "SW",
-        "upwind": null,
-        "acres": null,
-        "contained": null
-      },
+      "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 37",
+      "now": "Clear. AQI 36",
       "weekend": "Some haze likely Sat and Sun",
-      "why": "No data from Open-Meteo right now; the North Fire, 29 miles SW, weekend wind not known yet.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the SW at 9 mph; no active fires within 50 miles.",
+      "sources_failed": []
     },
     {
       "name": "Geyserville",
       "zip": "95441",
       "lat": 38.705,
       "lon": -122.902,
-      "aqi": 27,
+      "aqi": 35,
       "band": "good",
       "weekend_band": "good",
-      "fire": {
-        "name": "North",
-        "miles": 44,
-        "bearing": "S",
-        "upwind": null,
-        "acres": null,
-        "contained": null
-      },
+      "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 27",
+      "now": "Clear. AQI 35",
       "weekend": "Clear",
-      "why": "No data from Open-Meteo right now; the North Fire, 44 miles S, weekend wind not known yet.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the SW at 3 mph; no active fires within 50 miles.",
+      "sources_failed": []
     },
     {
       "name": "Cloverdale",
       "zip": "95425",
       "lat": 38.805,
       "lon": -123.017,
-      "aqi": 34,
+      "aqi": 37,
       "band": "good",
       "weekend_band": "good",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 34",
+      "now": "Clear. AQI 37",
       "weekend": "Clear",
-      "why": "No data from Open-Meteo right now; no active fires within 50 miles.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the S at 4 mph; no active fires within 50 miles.",
+      "sources_failed": []
     },
     {
       "name": "Middletown",
       "zip": "95461",
       "lat": 38.752,
       "lon": -122.615,
-      "aqi": 27,
+      "aqi": 35,
       "band": "good",
       "weekend_band": "good",
       "fire": null,
       "warnings": [],
-      "now": "Clear. AQI 27",
+      "now": "Clear. AQI 35",
       "weekend": "Clear",
-      "why": "No data from Open-Meteo right now; no active fires within 50 miles.",
-      "sources_failed": [
-        "wind"
-      ]
+      "why": "Wind from the SW at 15 mph; no active fires within 50 miles.",
+      "sources_failed": []
     }
   ]
 }
